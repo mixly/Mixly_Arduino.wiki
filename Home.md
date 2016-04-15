@@ -1,1 +1,1 @@
-Welcome to the Mixly_Arduino wiki!
+# Welcome to the Mixly wiki!
