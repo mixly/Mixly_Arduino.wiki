@@ -1,1 +1,0 @@
-This is english version for Mixly home page
