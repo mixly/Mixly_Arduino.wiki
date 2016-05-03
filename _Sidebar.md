@@ -1,5 +1,3 @@
-![micropython](https://avatars1.githubusercontent.com/u/6298560?s=140)
-
 # 英文
 - **[[Installation for Mixly]]**
 - **[[Input and Output]]**
