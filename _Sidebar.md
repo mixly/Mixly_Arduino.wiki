@@ -15,7 +15,7 @@
 ## Micropython on Linux/Mac/Windows
 - **[[Installation|Getting Started]]**
 
-# General info
+# 英文
 - **[Official Site](http://micropython.org/)**
 - **[Forum](http://forum.micropython.org/)**
 - **[[Differences to CPython|Differences]]**
