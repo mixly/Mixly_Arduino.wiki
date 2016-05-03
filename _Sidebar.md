@@ -1,6 +1,6 @@
 ![micropython](https://avatars1.githubusercontent.com/u/6298560?s=140)
 
-# 中文
+# 英文
 - **[[啊哈哈]]**
 - **[[嘻嘻嘻嘻]]**
 - **[[嘿嘿]]**
@@ -18,7 +18,7 @@
 ## Micropython on Linux/Mac/Windows
 - **[[Installation|Getting Started]]**
 
-# 英文
+# 中文
 - **[Official Site](http://micropython.org/)**
 - **[Forum](http://forum.micropython.org/)**
 - **[[Differences to CPython|Differences]]**
