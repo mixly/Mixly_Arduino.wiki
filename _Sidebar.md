@@ -2,7 +2,7 @@
 
 # 中文
 - **[[Learn Micropython|Learn Micropython]]**
-- **[micropython-lib](https://github.com/micropython/micropython-lib)**: ported stdlib
+- **[micropython-lib]**
 - **[[Tips and Tricks]]**
 - **[[FAQ]]**
 ## Python Boards and MCUs
