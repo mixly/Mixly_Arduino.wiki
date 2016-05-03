@@ -1,8 +1,11 @@
 ![micropython](https://avatars1.githubusercontent.com/u/6298560?s=140)
 
 # 中文
-- **[[Learn Micropython|Learn Micropython]]**
-- **[micropython-lib]**
+- **[[啊哈哈]]**
+- **[[嘻嘻嘻嘻]]**
+- **[[嘿嘿]]**
+- **[[Tips and Tricks]]**
+- **[[Tips and Tricks]]**
 - **[[Tips and Tricks]]**
 - **[[FAQ]]**
 ## Python Boards and MCUs
