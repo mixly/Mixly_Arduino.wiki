@@ -1,4 +1,4 @@
-# 英文
+# English Version
 - **[[Installation for Mixly]]**
 - **[[I/O]]**
 - **[[Control]]**
@@ -15,8 +15,18 @@
 - **[[Functions]]**
 - **[[Mixly Factory]]**
 
-# 中文
-- **[Official Site](http://micropython.org/)**
-- **[Forum](http://forum.micropython.org/)**
-- **[[Differences to CPython|Differences]]**
-- **[[Performance|Performance]]**
+# Chinese Version
+- **[[Mixly安装]]**
+- **[[Mixly库的使用]]**
+- **[[Mixly安装]]**
+- **[[Mixly库的使用]]**
+- **[[Mixly安装]]**
+- **[[Mixly库的使用]]**
+- **[[Mixly安装]]**
+- **[[Mixly库的使用]]**
+- **[[Mixly安装]]**
+- **[[Mixly库的使用]]**
+- **[[Mixly安装]]**
+- **[[Mixly库的使用]]**
+- **[[Mixly安装]]**
+- **[[Mixly库的使用]]**
