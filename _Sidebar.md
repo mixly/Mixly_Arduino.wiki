@@ -1,6 +1,6 @@
 # 英文
 - **[[Installation for Mixly]]**
-- **[[Input and Output]]**
+- **[[I/O]]**
 - **[[Control]]**
 - **[[Mathematics]]**
 - **[[Text]]**
