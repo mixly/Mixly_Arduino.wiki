@@ -16,6 +16,7 @@ Infrared blocks provide sending and receiving functions for you so that you can 
 ### I2C communication
 Inter-integrated Circuit, also called I2C, is a special way to realize Synchronous communication。There are many advantages. The control method is simple, the number of interface line is less, and it have a high communication rate.
 Mixly supports I2C reading and writing, and support actuators based on I2C.
+
 ![](https://github.com/xbed/Mixly_Arduino/blob/master/wiki_pic/commu-en5.png)
 
 ### SPI communication
