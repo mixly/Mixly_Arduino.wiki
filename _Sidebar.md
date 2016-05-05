@@ -14,6 +14,12 @@
 - **[[Variables]]**
 - **[[Functions]]**
 - **[[Factory]]**
+- **[[Programming building area]]**
+- **[[Coding area]]**
+- **[[System function area]]**
+- **[[Message area]]**
+- **[[Factory making]]**
+- **[[Demonstration Case]]**
 
 # 中文版本
 - **[[Mixly安装]]**
@@ -30,4 +36,9 @@
 - **[[以太网]]**
 - **[[变量]]**
 - **[[函数]]**
-- **[[第三方扩展]]**
+- **[[程序建构区]]**
+- **[[代码程序区]]**
+- **[[系统功能区]]**
+- **[[消息提示区]]**
+- **[[自定义公司库]]**
+- **[[示范案例]]**
