@@ -13,7 +13,7 @@
 - **[[Ethernet]]**
 - **[[Variables]]**
 - **[[Functions]]**
-- **[[Mixly Factory]]**
+
 
 # 中文版本
 - **[[Mixly安装]]**
