@@ -40,5 +40,5 @@
 - **[[代码程序区]]**
 - **[[系统功能区]]**
 - **[[消息提示区]]**
-- **[自定义公司库](http://docs.micropython.org/en/latest/library/pyb.html)**
+- **[自定义公司库](https://github.com/xbed/Mixly_Company_Extend/blob/master/Instructions-%E5%A6%82%E4%BD%95%E4%B8%BAMixly%E5%86%99%E4%B8%80%E4%B8%AA%E5%85%AC%E5%8F%B8%E5%BA%93.pdf)**
 - **[[示范案例]]**
