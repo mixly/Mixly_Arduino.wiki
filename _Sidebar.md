@@ -19,7 +19,7 @@
 - **[[System function area]]**
 - **[[Message area]]**
 - **[[Factory making]]**
-- **[[Demonstration Case]]**
+
 
 # 中文版本
 - **[[Mixly安装]]**
