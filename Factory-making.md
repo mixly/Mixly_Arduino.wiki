@@ -60,7 +60,7 @@ Under media directory is some media files, mostly images of this catalog are non
 ![](https://github.com/xbed/Mixly_Arduino/blob/master/wiki_pic/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%85%AC%E5%8F%B8%E5%BA%9317.png)
 
 All media files in the media / xxx can, xxx is a sub-folder, usually named after the company
-### xxx.xml文件
+### xxx.xml
 xxx.xml file is a very important document, it is essential, usually named after the company. In this file defines all modules need to be rendered, and the entire library path related files (ie those mentioned earlier file directory).
 The following is an example of empty, it can be modified based on this example.
 
