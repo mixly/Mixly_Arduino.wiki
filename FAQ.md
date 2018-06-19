@@ -1,14 +1,14 @@
 下面是用户常见的一些问题及解决方案。
 
 
-> 1. 同一个库在995上可以使用，但在996、997上使用不了
+1. 同一个库在995上可以使用，但在996、997上使用不了
 ```
 解决方法：这是由于blockly核心升级导致的，新版的blockly不再向前兼容。可采用如下二种方法：
 - 方法1：采用>=998版本；
 - 方法2：将旧版库里block/XX.js中全局替换appendTitle为appendField,generator/XX.js中全局替换getTitleValue为getFieldValue
 ```
 
-> 2. arduino系列板子，点击上传后出现`avrdude: stk500v2_ReceiveMessage(): timeout`
+2. arduino系列板子，点击上传后出现`avrdude: stk500v2_ReceiveMessage(): timeout`
 ```
 解决方法：按下列可能方法依次检查。
 - 方法1： 板子下拉框中选的板子型号和实际计算机连接的板子型号不对；
