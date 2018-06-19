@@ -8,11 +8,12 @@
 - 方法2：将旧版库里block/XX.js中全局替换`appendTitle`为`appendField`,generator/XX.js中全局替换`getTitleValue`为`getFieldValue`
 
 
-> 2. arduino系列板子，点击上传后出现
-
+> 2. arduino系列板子，点击上传后出现`avrdude: stk500v2_ReceiveMessage(): timeout`
+```
 解决方法：按下列可能方法依次检查。
 - 方法1： 板子下拉框中选的板子型号和实际计算机连接的板子型号不对；
 - 方法2： 串口下拉框选择不对，可通过设备管理器查看板子对应的是哪个串口；
 - 方法3： 板子与电脑接口松动。可尝试拔了板子，再重新插上；
 - 方法4： 数据线坏了，可尝试换数据线；
 - 方法5： 板子换了，可尝试换新板子；
+```
