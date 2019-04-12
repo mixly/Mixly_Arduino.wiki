@@ -5,7 +5,8 @@
 ```
 解决方法：这是由于blockly核心升级导致的，新版的blockly不再向前兼容。可采用如下二种方法：
 - 方法1：采用>=998版本；
-- 方法2：将旧版库里block/XX.js中全局替换appendTitle为appendField,generator/XX.js中全局替换getTitleValue为getFieldValue
+- 方法2：将旧版库里block/XX.js中全局替换appendTitle为appendField
+		将generator/XX.js中全局替换getTitleValue为getFieldValue
 ```
 
 2. arduino系列板子，点击上传后出现`avrdude: stk500v2_ReceiveMessage(): timeout`
@@ -28,5 +29,22 @@
 
 4. Mixly 支持给哪些硬件进行编程？
 ```
+- arduino 系列
+- ESP8266 系列
+	- Ruilong Esp8266 Board
+	- Wemos D1
+	- NodeMCU
+	- ...
+- Eep32 系列
+	- 掌控板
+	- MixGo
+	- Esp32
+	- ...
+- Micro:bit
+```
 
+5. Mixly 支持使用哪些语言进行编程？
+```
+- Mixly本身采用图形化编程，但实际是将图形化程序转化为代码后再上传到开发板。
+- 因此，从代码上来说，Mixly支持Arduino C语言, microPython 语言编程。
 ```
